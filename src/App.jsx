@@ -8,6 +8,7 @@ import Comments from './pages/Comment.jsx';
 import Allbums from './pages/Allbums.jsx';
 import Photo from './pages/Photo.jsx';
 import Todo from './pages/Todo.jsx';
+import Footer from './components/Footer.jsx';
 
 
 
@@ -30,6 +31,7 @@ function App() {
 		
 		
 		</Routes>
+		<Footer />
 
 		</BrowserRouter>	
 

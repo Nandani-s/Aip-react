@@ -8,14 +8,10 @@ import Allbums from '../pages/Allbums.jsx';
 import Photo from '../pages/Photo.jsx';
 import Todo from '../pages/Todo.jsx';
 
-
-
-
-
-
 function Nav() {
   return (
 	<div className='px-24 py-12 h-30 bg-sky-200 gap-12 flex justify-center '>
+
 		<Link to="/users">Users</Link>&nbsp;
 		<Link to="/posts">Posts</Link>&nbsp;
 		<Link to="/comments">Comments</Link>&nbsp;

@@ -10,7 +10,7 @@ function Users() {
 	const fatchData = async () => {
 		const response = await axios.get('https://jsonplaceholder.typicode.com/users')
 		console.log('response', response.data);
-		setData(response.data)
+		setData(response.data.slice(0,5));
 		setLoad(false)
 	}
 
@@ -24,13 +24,13 @@ function Users() {
 	return (<>
 		{load ? (
 			<>
-				<div className="bg-red-500">
+				<div className="bg-gray-200 text-4xl text-center flex justify-center h-150 items-center">
 					loading....
 				</div>
 
 			</>
 		) : (
-           <div className='m-24 text-2xl'>
+           <div className='m-24 text-2xl '>
 			{data && data.map(user => (
 			
 				<div key={user.id}>
